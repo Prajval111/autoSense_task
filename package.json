@@ -1,0 +1,27 @@
+{
+  "name": "autosense_task",
+  "version": "1.0.0",
+  "description": "nodeJS Take home exercise",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "nodemon --exec ts-node src/index.ts",
+    "test": "npm run dev"
+  },
+  "author": "Prajval Adhav",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "JSONStream": "^1.3.5",
+    "node-fetch": "^3.3.2",
+    "stream-json": "^2.1.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.5.0",
+    "nodemon": "^3.1.14",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.2"
+  }
+}
